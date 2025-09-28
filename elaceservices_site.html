@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ElaceServices</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f7fa;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(135deg, #0077b6, #00b4d8);
+      color: white;
+      padding: 2rem;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+    header p {
+      font-size: 1.2rem;
+      margin-top: .5rem;
+    }
+    nav {
+      background: #03045e;
+      padding: 1rem;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 1rem;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      color: #90e0ef;
+    }
+    section {
+      max-width: 1100px;
+      margin: auto;
+      padding: 2rem;
+    }
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+    .card {
+      background: white;
+      padding: 1.5rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: transform 0.2s ease;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+    }
+    .card h3 {
+      margin-top: 0;
+      color: #0077b6;
+    }
+    .contact {
+      text-align: center;
+      background: #0077b6;
+      color: white;
+      padding: 2rem;
+      border-radius: 12px;
+    }
+    .contact a {
+      color: #ffd60a;
+      font-weight: bold;
+      text-decoration: none;
+    }
+    footer {
+      background: #03045e;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>ElaceServices</h1>
+    <p>In‑Home Services for Everything You're Too Busy (or Lazy 😉) to Do</p>
+  </header>
+
+  <nav>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="services">
+    <h2 style="text-align:center; margin-bottom:1.5rem;">Our Services</h2>
+    <div class="services">
+      <div class="card">
+        <h3>Furniture Assembly</h3>
+        <p>Quick and professional furniture setup so you can relax.</p>
+      </div>
+      <div class="card">
+        <h3>Lawn Mowing</h3>
+        <p>Keep your yard looking fresh without breaking a sweat.</p>
+      </div>
+      <div class="card">
+        <h3>Car Cleaning</h3>
+        <p>Interior and exterior car cleaning brought to your home.</p>
+      </div>
+      <div class="card">
+        <h3>Oil Change</h3>
+        <p>Stay on top of car maintenance without the hassle.</p>
+      </div>
+      <div class="card">
+        <h3>Flat Tire Change</h3>
+        <p>Stranded? We’ll get your tire changed fast and safely.</p>
+      </div>
+      <div class="card">
+        <h3>Tree Trimming</h3>
+        <p>Professional trimming to keep your property safe and neat.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="contact">
+      <h2>Contact Us</h2>
+      <p>📞 <a href="tel:8637992982">863‑799‑2982</a></p>
+      <p>📧 <a href="mailto:elaceservices@gmail.com">elaceservices@gmail.com</a></p>
+      <p>Serving your needs, so you don’t have to lift a finger!</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 ElaceServices. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
